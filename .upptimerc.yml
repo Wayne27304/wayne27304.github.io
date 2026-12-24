@@ -17,7 +17,7 @@ sites:
     url: https://stat.wayhost.cc.cd/
 
 status-website:
-  baseUrl: /
+  cname: status.wayhost.cc.cd
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Wayhost 狀態
   introTitle: "**Wayhost** 服務狀態"
