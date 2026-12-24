@@ -28,6 +28,9 @@ status-website:
     - title: GitHub
       href: https://github.com/Wayne27304/wayne27304.github.io
 
+secrets:
+  - NOTIFICATION_DISCORD_WEBHOOK_URL
+
 i18n:
   activeIncidents: 活動中的事件
   allSystemsOperational: 所有系統均正常運作
