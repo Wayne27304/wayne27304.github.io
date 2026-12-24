@@ -15,6 +15,8 @@ sites:
     url: https://docs.wayhost.cc.cd/
   - name: Komari
     url: https://stat.wayhost.cc.cd/
+  - name: 狀態頁
+    url: https://status.wayhost.cc.cd/
 
 status-website:
   cname: status.wayhost.cc.cd
