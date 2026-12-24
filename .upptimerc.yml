@@ -1,4 +1,4 @@
-# test
+# Change these first
 owner: Wayne27304
 repo: wayne27304.github.io
 
@@ -17,6 +17,7 @@ sites:
     url: https://stat.wayhost.cc.cd/
 
 status-website:
+  baseUrl: /
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Wayhost 狀態
   introTitle: "**Wayhost** 服務狀態"
