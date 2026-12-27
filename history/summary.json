@@ -95,19 +95,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/stat.wayhost.cc.cd.ico",
     "slug": "komari",
     "status": "up",
-    "uptime": "99.91%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.91%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 991,
     "timeDay": 1004,
     "timeWeek": 991,
     "timeMonth": 991,
     "timeYear": 991,
-    "dailyMinutesDown": {
-      "2026-12-27": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "狀態頁",
