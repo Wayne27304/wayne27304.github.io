@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 543,
-    "timeDay": 530,
-    "timeWeek": 543,
-    "timeMonth": 543,
-    "timeYear": 543,
+    "time": 542,
+    "timeDay": 529,
+    "timeWeek": 542,
+    "timeMonth": 542,
+    "timeYear": 542,
     "dailyMinutesDown": {}
   },
   {
@@ -22,19 +22,19 @@
     "url": "https://panel.wayhost.cc.cd/",
     "icon": "https://icons.duckduckgo.com/ip3/panel.wayhost.cc.cd.ico",
     "slug": "面板",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "98.41%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.73%",
-    "uptimeYear": "99.73%",
+    "status": "up",
+    "uptime": "99.72%",
+    "uptimeDay": "98.36%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "99.72%",
     "time": 1337,
-    "timeDay": 1429,
+    "timeDay": 1427,
     "timeWeek": 1337,
     "timeMonth": 1337,
     "timeYear": 1337,
     "dailyMinutesDown": {
-      "2026-12-30": 23
+      "2026-12-30": 24
     }
   },
   {
@@ -49,7 +49,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 504,
-    "timeDay": 475,
+    "timeDay": 474,
     "timeWeek": 504,
     "timeMonth": 504,
     "timeYear": 504,
@@ -61,19 +61,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel.wayhost.cc.cd.ico",
     "slug": "discord",
     "status": "up",
-    "uptime": "99.84%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.84%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1244,
     "timeDay": 1456,
     "timeWeek": 1244,
     "timeMonth": 1244,
     "timeYear": 1244,
-    "dailyMinutesDown": {
-      "2026-12-30": 13
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "教學文檔",
@@ -87,7 +85,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 442,
-    "timeDay": 416,
+    "timeDay": 418,
     "timeWeek": 442,
     "timeMonth": 442,
     "timeYear": 442,
@@ -99,19 +97,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/stat.wayhost.cc.cd.ico",
     "slug": "komari",
     "status": "up",
-    "uptime": "99.84%",
-    "uptimeDay": "99.09%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.84%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1009,
-    "timeDay": 1046,
+    "timeDay": 1047,
     "timeWeek": 1009,
     "timeMonth": 1009,
     "timeYear": 1009,
-    "dailyMinutesDown": {
-      "2026-12-30": 13
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "狀態頁",
