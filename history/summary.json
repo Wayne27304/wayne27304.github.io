@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel.wayhost.cc.cd.ico",
     "slug": "面板",
     "status": "down",
-    "uptime": "99.63%",
-    "uptimeDay": "98.72%",
-    "uptimeWeek": "99.58%",
-    "uptimeMonth": "99.63%",
-    "uptimeYear": "99.63%",
+    "uptime": "99.62%",
+    "uptimeDay": "98.66%",
+    "uptimeWeek": "99.57%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.62%",
     "time": 1552,
     "timeDay": 2185,
     "timeWeek": 1552,
@@ -35,7 +35,7 @@
     "timeYear": 1552,
     "dailyMinutesDown": {
       "2026-12-30": 24,
-      "2027-01-01": 18
+      "2027-01-01": 19
     }
   },
   {
@@ -62,11 +62,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel.wayhost.cc.cd.ico",
     "slug": "discord",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
+    "uptime": "99.99%",
+    "uptimeDay": "99.91%",
     "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 1328,
     "timeDay": 1813,
     "timeWeek": 1328,
@@ -100,18 +100,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/stat.wayhost.cc.cd.ico",
     "slug": "komari",
     "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "98.17%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "99.77%",
-    "uptimeYear": "99.77%",
+    "uptime": "99.76%",
+    "uptimeDay": "98.11%",
+    "uptimeWeek": "99.73%",
+    "uptimeMonth": "99.76%",
+    "uptimeYear": "99.76%",
     "time": 1008,
     "timeDay": 935,
     "timeWeek": 1008,
     "timeMonth": 1008,
     "timeYear": 1008,
     "dailyMinutesDown": {
-      "2027-01-01": 26
+      "2027-01-01": 27
     }
   },
   {
