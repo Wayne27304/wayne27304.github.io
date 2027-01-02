@@ -97,20 +97,20 @@
     "url": "https://stat.wayhost.cc.cd/",
     "icon": "https://icons.duckduckgo.com/ip3/stat.wayhost.cc.cd.ico",
     "slug": "komari",
-    "status": "down",
-    "uptime": "99.80%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "99.80%",
-    "time": 1018,
-    "timeDay": 1010,
-    "timeWeek": 1020,
-    "timeMonth": 1018,
-    "timeYear": 1018,
+    "status": "up",
+    "uptime": "99.79%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.72%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.79%",
+    "time": 1020,
+    "timeDay": 1025,
+    "timeWeek": 1022,
+    "timeMonth": 1020,
+    "timeYear": 1020,
     "dailyMinutesDown": {
       "2027-01-01": 26,
-      "2027-01-02": 1
+      "2027-01-02": 2
     }
   },
   {
