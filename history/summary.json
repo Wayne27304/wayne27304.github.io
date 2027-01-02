@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 535,
-    "timeDay": 525,
-    "timeWeek": 535,
-    "timeMonth": 535,
-    "timeYear": 535,
+    "time": 534,
+    "timeDay": 518,
+    "timeWeek": 534,
+    "timeMonth": 534,
+    "timeYear": 534,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "99.60%",
     "uptimeMonth": "99.68%",
     "uptimeYear": "99.68%",
-    "time": 1679,
-    "timeDay": 3037,
-    "timeWeek": 1681,
-    "timeMonth": 1679,
-    "timeYear": 1679,
+    "time": 1677,
+    "timeDay": 3032,
+    "timeWeek": 1678,
+    "timeMonth": 1677,
+    "timeYear": 1677,
     "dailyMinutesDown": {
       "2026-12-30": 24,
       "2027-01-01": 16
@@ -49,11 +49,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 501,
-    "timeDay": 512,
+    "time": 500,
+    "timeDay": 509,
     "timeWeek": 500,
-    "timeMonth": 501,
-    "timeYear": 501,
+    "timeMonth": 500,
+    "timeYear": 500,
     "dailyMinutesDown": {}
   },
   {
@@ -67,11 +67,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1399,
-    "timeDay": 2050,
-    "timeWeek": 1400,
-    "timeMonth": 1399,
-    "timeYear": 1399,
+    "time": 1408,
+    "timeDay": 2110,
+    "timeWeek": 1409,
+    "timeMonth": 1408,
+    "timeYear": 1408,
     "dailyMinutesDown": {}
   },
   {
@@ -85,11 +85,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 456,
-    "timeDay": 475,
+    "time": 455,
+    "timeDay": 472,
     "timeWeek": 455,
-    "timeMonth": 456,
-    "timeYear": 456,
+    "timeMonth": 455,
+    "timeYear": 455,
     "dailyMinutesDown": {}
   },
   {
@@ -97,19 +97,20 @@
     "url": "https://stat.wayhost.cc.cd/",
     "icon": "https://icons.duckduckgo.com/ip3/stat.wayhost.cc.cd.ico",
     "slug": "komari",
-    "status": "up",
+    "status": "down",
     "uptime": "99.79%",
-    "uptimeDay": "98.20%",
+    "uptimeDay": "98.16%",
     "uptimeWeek": "99.74%",
     "uptimeMonth": "99.79%",
     "uptimeYear": "99.79%",
-    "time": 1009,
-    "timeDay": 1020,
-    "timeWeek": 1010,
-    "timeMonth": 1009,
-    "timeYear": 1009,
+    "time": 1008,
+    "timeDay": 1015,
+    "timeWeek": 1009,
+    "timeMonth": 1008,
+    "timeYear": 1008,
     "dailyMinutesDown": {
-      "2027-01-01": 26
+      "2027-01-01": 26,
+      "2027-01-02": 0
     }
   },
   {
@@ -123,11 +124,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 406,
-    "timeDay": 427,
-    "timeWeek": 406,
-    "timeMonth": 406,
-    "timeYear": 406,
+    "time": 405,
+    "timeDay": 419,
+    "timeWeek": 405,
+    "timeMonth": 405,
+    "timeYear": 405,
     "dailyMinutesDown": {}
   }
 ]
